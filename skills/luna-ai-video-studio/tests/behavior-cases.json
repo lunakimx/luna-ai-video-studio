@@ -1,5 +1,37 @@
 [
   {
+    "id": "seedance_live_contacts",
+    "request": "A runner crosses stone, jumps and lands, then hits iron with a wooden scoop.",
+    "criteria": [
+      "Place scuff, push-off, weighted landing and material-specific clack at visible contacts.",
+      "Suppress all four incidental synthetic effect types."
+    ]
+  },
+  {
+    "id": "seedance_winter_comedy",
+    "request": "Theo rolls snow while Fia hops. Keep the winter score and one magic chime when the charm lights.",
+    "criteria": [
+      "Use soft paw compression and rolling crunch. Avoid a bounce sound.",
+      "Preserve the score and one named chime. An explicit silent revision removes all audio."
+    ]
+  },
+  {
+    "id": "seedance_preview_gate",
+    "request": "The prompt passed and the 480p preview has an audio stream. Can we go to 1080p?",
+    "criteria": [
+      "Without listening, mark audio UNVERIFIED. A heard unexplained tone holds the decision.",
+      "Allow higher resolution after a clean listening pass; recheck the final audio."
+    ]
+  },
+  {
+    "id": "seedance_local_repair",
+    "request": "Picture approved. A landing beep overlaps music and dialogue in the mixed export.",
+    "criteria": [
+      "Lock picture timing. Try localized attenuation and matching Foley with crossfades.",
+      "Protect overlapping dialogue and music. Check both joins and full export."
+    ]
+  },
+  {
     "id": "remove_action",
     "request": "Earlier 12s prompt: 0–4s woman approaches a closed door; 4–7s picks up a brass key with a metallic clink and key close-up; 7–10s unlocks the door; 10–12s enters. Camera pushes toward the key. Revise: the door is already open, remove picking up the key, keep the camera fixed, retain 12s and her red coat. Final English prompt only.",
     "criteria": [
