@@ -449,6 +449,18 @@ If the user supplies music, dialogue, or an audio reference, treat it as an auth
 
 If the model supports native audio, integrate audio direction into the generation prompt. Otherwise provide a separate short audio prompt only when useful.
 
+### Seedance movement audio
+
+For live action, select the contacts visible in the shot and name the surface and force in English. Example: “Rubber soles scuff the stone as she runs. One scrape at push-off, quiet air during the leap, then a weighted heel-to-toe landing. The wooden scoop strikes the iron rim with one short clack.”
+
+For Fia and Theo, keep contacts light and let feline reactions carry the joke. Example: “Paws softly compress fresh snow. The rolling snowball makes a low, continuous crunch until Theo lets go.” Keep requested winter music and intentional fantasy cues. Give each fantasy cue a source and a moment. Honor an explicit silent brief throughout.
+
+Scope the guard to incidental movement: “Keep footsteps, jumps, landings and impacts free of game sound effects, electronic beeps, synthesized spring boings and digital transition tones.” Preserve musical bells within an approved score.
+
+During prompt QC check source, contact and protected cues. Before choosing higher-resolution production, listen through the 480p test with picture, including quiet gaps. Log actual intervals for unexplained tones, mistimed contacts or lost requested sounds. Unheard audio stays UNVERIFIED. Advance on a clean listening pass and recheck the final export, especially if audio was generated again.
+
+If the picture is approved, lock it. On a copy, isolate the offending interval on the effects stem, replace it with matching Foley or adjacent ambience, and crossfade the edges. With a mixed track, audition the smallest local attenuation first. If it damages dialogue or music, use clean stems or rebuild that interval with the approved sources. Listen across both joins and through the exported clip before clearing the defect.
+
 ## Motion and physical evidence
 
 Movement must affect the world around it.
